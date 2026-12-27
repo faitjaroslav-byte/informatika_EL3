@@ -25,6 +25,7 @@ theme:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/print-export.css
 
 markdown_extensions:
   - admonition
@@ -67,3 +68,7 @@ nav:
           - 05. MediPoint: ukoly/ukol-3-data-grafy/05-medipoint.md
           - 06. GameNest: ukoly/ukol-3-data-grafy/06-gamenest.md
       - 4. Vývojové diagramy: ukoly/ukol-4-vyvojove-diagramy.md
+  - Tisk a export PDF: tisk/index.md
+
+extra_javascript:
+  - assets/javascripts/print-export.js
